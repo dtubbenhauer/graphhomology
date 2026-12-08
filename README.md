@@ -9,11 +9,12 @@ The arXiv version will be available at
 
 > https://arxiv.org/abs/2607.01632
 
-The repository contains one main file:
+The repository contains two main files:
 
 1. `mobius_homology_colab_v2.ipynb`, a self-contained Google Colab notebook for
    computing the homology associated with a perfect matching graph using
    the Möbius Frobenius algebra construction.
+2. `penrose_lean.zip` documenting the Lean verification of the claims found in the above paper. 
 
 The goal is transparency: the notebook gives an executable version of the
 construction, including the local Frobenius algebra maps, the cube of
@@ -28,7 +29,7 @@ If you find any errors in the paper **please email me**:
 
 Same goes for any errors related to this page.
 
-## Main file
+## Main computational file
 
 ### `mobius_homology_colab_v2.ipynb`
 
@@ -310,9 +311,15 @@ The notebook uses the following conventions.
 - Linear algebra is over $\mathbb{C}$;
 - The displayed Poincare polynomial records homological degree and the graded dimensions of the chain groups.
 
+## Lean verification
+
+### `penrose_lean.zip`
+
+The Lean development checks the signed cube of resolutions, the square-zero differential, invariance, and the graded Euler characteristic in a finite ribbon-graph model. It records the virtual move classification and the cobordism presentation as explicit hypotheses. 
+
 ## Relation to the paper
 
-The computations are intended to support examples and checks in the paper
+The computations and Lean code files are intended to support examples and checks in the paper
 
 Categorifying the Penrose polynomial using nonorientable surfaces
 
@@ -340,6 +347,8 @@ In addition, the following file
 
 and corresponding .tex file contain more details for some of the proofs found in the main paper; the proofs for which this occurs are signposted in both documents.
 
+Furthermore, the claim index contained in the Lean code files gives the declarations and dependencies for the 40 numbered results in the paper. 
+
 ## Repository contents
 
 Current intended contents:
@@ -350,6 +359,7 @@ LICENSE
 mobius_homology_colab.ipynb
 additional_material.pdf
 additional_material.tex
+penrose_lean.zip
 ```
 
 Additional examples, corrected notebooks, or output files may be added later.
