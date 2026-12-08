@@ -1,6 +1,6 @@
 # Categorifying the Penrose polynomial using nonorientable surfaces
 
-This repository contains supplementary computational material and formalization for joint work with
+This repository contains supplementary computational and formalization material for joint work with
 Daniel W. Collison, titled
 
 > Categorifying the Penrose polynomial using nonorientable surfaces
