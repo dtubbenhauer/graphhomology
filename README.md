@@ -5,7 +5,7 @@ Daniel W. Collison, titled
 
 > Categorifying the Penrose polynomial using nonorientable surfaces
 
-The arXiv version will be available at
+The arXiv version is available at
 
 > https://arxiv.org/abs/2607.01632
 
