@@ -13,7 +13,7 @@ The repository contains two main files:
 
 1. `mobius_homology_colab_v2.ipynb`, a self-contained Google Colab notebook for
    computing the homology associated with a perfect matching graph using
-   the Möbius Frobenius algebra construction.
+   the Möbius Frobenius algebra construction;
 2. `penrose_lean.zip`, documenting the Lean verification of the claims found in the above paper. 
 
 The goal is transparency: the notebook gives an executable version of the
